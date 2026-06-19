@@ -1,0 +1,24 @@
+server:
+  host: 127.0.0.1
+  port: 8383
+  origin_white_list:
+    - http://localhost
+    - http://127.0.0.1
+  cookie_secret: IKUa92V5PCN9iCXJEFNQ6aZCUY3QnG1V
+  read_timeout: 10s
+  write_timeout: 10s
+database:
+  driver: sqlite
+  path: ./bindx.db
+bind:
+  config_dir: /etc/bind
+  zone_dir: /etc/bind/zones
+  named_checkconf: named-checkconf
+  named_checkzone: named-checkzone
+  rndc: rndc
+  rndc_key: /etc/bind/rndc.key
+  named_conf_path: /etc/bind/named.conf
+auth:
+  session_duration: 24h0m0s
+  jwt_secret: wdKAnidl3AXnAfzcD1YHnoRetrfg1yLx
+  bcrypt_cost: 12

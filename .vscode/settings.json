@@ -1,0 +1,20 @@
+{
+    "cSpell.words": [
+        "bindx",
+        "bytedance",
+        "Checkconf",
+        "checkzone",
+        "earlydata",
+        "encryptcookie",
+        "gofiber",
+        "jsend",
+        "Prefork",
+        "Rndc",
+        "sqlc",
+        "zconst",
+        "zerolog"
+    ],
+    "gopls": {
+        "ui.navigation.importShortcut": "Definition"
+    }
+}

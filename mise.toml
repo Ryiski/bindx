@@ -1,0 +1,7 @@
+[tools]
+go = "latest"
+golines = "latest"
+just = "latest"
+"github:watchexec/watchexec" = "latest"
+sqlc = "latest"
+atlas = "latest"
